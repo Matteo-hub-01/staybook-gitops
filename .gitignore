@@ -1,4 +1,6 @@
 *private*key*
 *backup*secret*
 *.token
+pub-cert.pem
+sealed-secrets-cle-privee-*.yaml
 .env
